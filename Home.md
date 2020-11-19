@@ -1,3 +1,37 @@
+# THIS IS OBSOLETE. DON'T FOLLOW THROUGH THIS. ONLY FOLLOW THROUGH `README.md` NOW
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 # VU Amsterdam - CLTL - Pepper / Nao Framework
 
 ![Pepper Robot](https://github.com/cltl/pepper/blob/develop/docs/images/pepper.png)
